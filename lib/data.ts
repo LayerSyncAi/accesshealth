@@ -83,6 +83,21 @@ export const SERVICES = [
 	},
 ];
 
+export const MEDICAL_AIDS = [
+	"CIMAS",
+	"Fidelity Life Medical Aid Society",
+	"FBC Health",
+	"CellMed Health Medical Fund",
+	"First Mutual Health",
+	"Maisha Health Fund",
+	"Bonvie Medical Aid Scheme",
+	"Emerald Medical Aid Society",
+	"Corporate 24 Medical Aid",
+	"Salutem International Medical Fund",
+	"Alliance Health",
+	"MASCA",
+];
+
 export const TESTIMONIALS = [
 	{
 		name: "Esther M.",
@@ -111,6 +126,11 @@ export const TEAM: TeamMember[] = [
 		serviceSlug: "gp-consultation",
 		name: "Dr. Maumbe M.N",
 		bio: "Overseeing excellence in patient-centered care.",
+	},
+	{
+		serviceSlug: "gp-consultation",
+		name: "Dr. Mukombe K.C",
+		bio: "Delivering attentive, patient-focused general practice care.",
 	},
 	{
 		serviceSlug: "gp-consultation",
