@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 		title: "Our Services | Access Health Clinic",
 		description:
 			"Explore Access Health Clinic services: GP consultations, specialist physician clinics, ultrasound scans, minor surgery, and more.",
-		url: "https://accesshealth.co.zw/services",
+		url: "https://accesshealthcare.co.zw/services",
 	},
 };
 

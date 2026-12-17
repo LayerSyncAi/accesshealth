@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 	},
 	description:
 		"Warm, homely, and professional healthcare for families and seniors in Harare. GP consultations, specialist clinics, ultrasound scans, and more.",
-	metadataBase: new URL("https://accesshealth.co.zw"),
+	metadataBase: new URL("https://accesshealthcare.co.zw"),
 	icons: {
 		icon: [{ url: "/icon.png", type: "image/png" }],
 		shortcut: [{ url: "/icon.png", type: "image/png" }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 	openGraph: {
 		type: "website",
 		locale: "en_ZW",
-		url: "https://accesshealth.co.zw",
+		url: "https://accesshealthcare.co.zw",
 		siteName: "Access Health Clinic",
 		title: "Access Health Clinic | Quality Healthcare in Harare",
 		description:
@@ -52,7 +52,7 @@ export default function SiteLayout({
 		name: "Access Health Clinic",
 		description:
 			"Warm, homely, and professional healthcare for families and seniors in Harare.",
-		url: "https://accesshealth.co.zw",
+		url: "https://accesshealthcare.co.zw",
 		telephone: "+263783458985",
 		email: "accesshealthclinics@gmail.com",
 		address: {
