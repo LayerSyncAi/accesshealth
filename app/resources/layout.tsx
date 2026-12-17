@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 		title: "Health Resources | Access Health Clinic",
 		description:
 			"Access educational health resources from Access Health Clinic.",
-		url: "https://accesshealth.co.zw/resources",
+		url: "https://accesshealthcare.co.zw/resources",
 	},
 };
 

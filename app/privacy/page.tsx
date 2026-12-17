@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 		title: "Privacy Notice | Access Health Clinic",
 		description:
 			"How Access Health Medical Clinic collects, uses, protects and shares personal information.",
-		url: "https://accesshealth.co.zw/privacy",
+		url: "https://accesshealthcare.co.zw/privacy",
 	},
 };
 

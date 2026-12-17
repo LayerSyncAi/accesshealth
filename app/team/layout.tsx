@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 		title: "Meet the Team | Access Health Clinic",
 		description:
 			"Meet the dedicated doctors and staff at Access Health Clinic in Harare.",
-		url: "https://accesshealth.co.zw/team",
+		url: "https://accesshealthcare.co.zw/team",
 	},
 };
 

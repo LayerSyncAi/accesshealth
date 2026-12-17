@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 		title: "Contact Us | Access Health Clinic",
 		description:
 			"Get in touch with Access Health Clinic in Harare. Call, email, or visit us at Hogerty Hill Centre.",
-		url: "https://accesshealth.co.zw/contact",
+		url: "https://accesshealthcare.co.zw/contact",
 		siteName: "Access Health Clinic",
 		type: "website",
 	},
