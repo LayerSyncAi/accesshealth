@@ -8,7 +8,13 @@ import { contactEmail } from "@/lib/emailTemplates";
 export async function POST(req: Request) {
 	try {
 		const data = await req.json();
-		const { name, email, phone, message } = data;
+		const { name, email, phone, message, consent } = data;
+		if (consent !== true) {
+			return NextResponse.json(
+				{ ok: false, error: "Please tick the box to continue" },
+				{ status: 400 }
+			);
+		}
 		const { html, text } = contactEmail({
 			name,
 			email,

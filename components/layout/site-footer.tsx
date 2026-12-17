@@ -96,8 +96,16 @@ export function SiteFooter() {
 					</ul>
 				</div>
 			</div>
-			<div className="pb-8 text-center text-xs text-muted-foreground">
-				&copy; {new Date().getFullYear()} Access Health. All rights reserved.
+			<div className="container flex flex-col items-center justify-center gap-2 pb-8 text-center text-xs text-muted-foreground sm:flex-row sm:gap-3">
+				<span>
+					&copy; {new Date().getFullYear()} Access Health. All rights reserved.
+				</span>
+				<span aria-hidden="true" className="hidden sm:inline">
+					&middot;
+				</span>
+				<Link href="/privacy" className="hover:underline">
+					Privacy Notice
+				</Link>
 			</div>
 		</footer>
 	);

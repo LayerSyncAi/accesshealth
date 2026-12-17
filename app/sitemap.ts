@@ -8,5 +8,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		{ url: `${base}/team`, lastModified: new Date() },
 		{ url: `${base}/resources`, lastModified: new Date() },
 		{ url: `${base}/contact`, lastModified: new Date() },
+		{ url: `${base}/privacy`, lastModified: new Date() },
 	];
 }
