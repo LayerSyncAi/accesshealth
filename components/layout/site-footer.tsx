@@ -93,6 +93,11 @@ export function SiteFooter() {
 								Book an Appointment
 							</Link>
 						</li>
+						<li>
+							<Link href="/privacy" className="hover:underline">
+								Privacy Notice
+							</Link>
+						</li>
 					</ul>
 				</div>
 			</div>
